@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Base.Theme.ElectricityBillApp" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Primary colors -->
+        <item name="colorPrimary">#1565C0</item>
+        <item name="colorPrimaryVariant">#0D47A1</item>
+        <item name="colorSecondary">#FF9800</item>
+
+        <!-- App bar / status bar -->
+        <item name="android:statusBarColor">#0D47A1</item>
+        <item name="android:navigationBarColor">#1565C0</item>
+
+    </style>
+
+    <!-- Main theme -->
+    <style name="Theme.ElectricityBillApp" parent="Base.Theme.ElectricityBillApp" />
+
+</resources>
